@@ -1,51 +1,45 @@
 ---
 layout: home
 title: Pradyumnan Raghuveeran
-subtitle: "If it isn't beautiful, it's probably wrong."
 description: "Pradyumnan Raghuveeran - Graduate student in AI research"
 ---
 
-<p style="text-align: center;"> ~ Paul Dirac, a British Physicist</p>
+<section class="hero">
+  <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Pradyumnan Raghuveeran">
+  <div>
+    <p class="eyebrow">Graduate student · <a href="https://decode.mit.edu/" target="_blank" rel="noopener">DeCoDe Lab</a>, MIT</p>
+    <h1>Pradyumnan Raghuveeran</h1>
+    <p class="quote">“If it isn't beautiful, it's probably wrong.” <span>— Paul Dirac</span></p>
+    <div class="btns">
+      <a class="btn primary" href="{{ '/work_dir/work' | relative_url }}">My work</a>
+      <a class="btn" href="{{ '/assets/pdf/Pradyumnan_CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
+      <a class="btn" href="mailto:{{ site.social-network-links.email }}">Contact</a>
+    </div>
+  </div>
+</section>
 
-<p style="text-align: center;">Welcome — I'm Pradyumnan Raghuveeran.</p>
+<section class="block">
+  <h2>About</h2>
+  <p>I am currently a graduate student at the <strong>Massachusetts Institute of Technology</strong>, studying <strong>Computational Science and Engineering</strong> and <strong>Mechanical Engineering</strong>. I am a member of the <a href="https://decode.mit.edu/" target="_blank" rel="noopener"><strong>DeCoDe Lab</strong></a> at MIT, advised by <a href="https://meche.mit.edu/people/faculty/faez@mit.edu" target="_blank" rel="noopener"><strong>Prof. Faez Ahmed</strong></a>. My research interests lie in applying <strong>AI/ML techniques to problems in science</strong>. Beyond that, I'm drawn to mathematics, physics, rocketry and electrical engineering.</p>
+  <p class="callout">I am currently looking for funding opportunities for my research.</p>
+</section>
 
-I am curently a graduate student at the Massachusetts Institute of Technology. I'm majoring in <b>Computational Science and Engineering and Mechanical Engineering</b>. 
-My research interests lie in applying <b>AI/ML techniques for problems in science</b>.
-My work so far includes: 
+<section class="block">
+  <h2>Research</h2>
+  <div class="cards">
+    <a class="card" href="{{ '/work_dir/work' | relative_url }}"><h3>Open-Play Learning for Agentic Self Assembly</h3></a>
+    <a class="card" href="{{ '/work_dir/gnns' | relative_url }}"><h3>Graph Neural Networks for climate science</h3><p>Rainfall variability over India</p></a>
+    <a class="card" href="{{ '/work_dir/vd' | relative_url }}"><h3>Adaptive Voronoi diagrams of 3D objects</h3><p>Sampling-based algorithms</p></a>
+    <a class="card" href="{{ '/work_dir/fuel_sloshing' | relative_url }}"><h3>Fourier Neural Operators for fuel sloshing</h3><p>Space fuel tanks</p></a>
+  </div>
+</section>
 
-<br>
-<br>
+<section class="block">
+  <h2>Beyond research</h2>
+  <p>I play the violin and piano and listen to a lot of classical music, and I spend a considerable amount of time on chess and basketball. More <a href="{{ '/aboutme' | relative_url }}">about me</a> and my <a href="{{ '/academics' | relative_url }}">academics</a>.</p>
+</section>
 
-<ul>
-    <li>Open-Play Learning for Agentic Self Assembly</li>
-    <li>Graph Neural Networks (GNNs) for climate sciences</li>
-    <li>Adaptive algorithms for constructing Voronoi diagrams of 3D objects</li>
-    <li>Fourier Neural Operators (FNOs) for simulating fuel sloshing in space fuel tanks</li>
-</ul>
-
-Apart from these, I am also interested by problems in mathematics, physics, rocketry and electrical engineering.
-
-<br>
-<br>
-
-<b>I am currently looking for funding opportunities for my research.</b>
-
-<br>
-<br>
-
-You can find more about my <a href="/work_dir/work">work</a> and about my <a href="academics">academics</a> by clicking the links.
-
-<br>
-<br>
-
-In addition to my research, I like playing the violin and piano, and listening to classical music in general.
-I also spend a considerable amount of time playing chess and basketball. You can find more about my <a href="./aboutme">interests</a> here.
-
-<br>
-<br>
-
-<h4>Contact Me</h4>
-
-<br>
-
-If you wish to discuss anything related to my research, rocketry, AI/ML, mathematics, or science and engineering in general, please drop me an email. 
+<section class="block">
+  <h2>Contact</h2>
+  <p>If you'd like to discuss research, rocketry, AI/ML, mathematics, or science and engineering in general, please drop me an email at <a href="mailto:{{ site.social-network-links.email }}">{{ site.social-network-links.email }}</a>.</p>
+</section>
