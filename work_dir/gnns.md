@@ -11,6 +11,8 @@ I used ISRO's GSMaP satellite dataset for the task at hand. The model allows us 
 - Plan water management for floods and droughts well in advance
 - Identify optimal locations to build raingauge stations with minimal cost
 
+Paper: P. Raghuveeran, G. Chopra, A. Bankar, R. I. Sujith, <a href="https://arxiv.org/abs/2608.20947">"A Graph Neural Network Framework for Characterizing Rainfall Variability Regimes across India"</a>, arXiv:2608.20947, 2026.
+
 <iframe src="/assets/img/rainfall_variability.pdf#toolbar=0" width="100%" height="600px" style="border: none;">
     This browser does not support PDFs. Please download the PDF to view it.
 </iframe>

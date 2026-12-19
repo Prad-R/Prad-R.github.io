@@ -4,6 +4,15 @@ title: Academics
 subtitle: Relevant Coursework & Teaching Assistantships
 ---
 
+### Education
+
+- **Massachusetts Institute of Technology** (2026 – present)  
+  SM + PhD in Computational Science and Engineering and Mechanical Engineering. Researcher at the DeCoDE Lab, advised by Prof. Faez Ahmed.
+- **Indian Institute of Technology Madras** (2022 – 2026)  
+  B.Tech in Aerospace Engineering. Grade: 9.75/10.0.
+
+### Coursework
+
 The courses listed below are NOT an exhaustive list, but they cover a few important courses. 
 
 - Bolded course codes (**XX1234**) indicate that I secured the highest possible grade
@@ -20,6 +29,7 @@ The following summarizes my teaching and relevant academic experience.
 
 - Introduction to Scientific Computing (**ID2090**)
 - Algorithms in Computational Geometry (**ED5310**)
+- AI for Engineering Design
 - Foundations of Machine Learning (DA5400*)
 - Machine Learning Practice (**OB2208**)
 - Systems Engineering for Deep Learning (CS6886)
@@ -34,6 +44,7 @@ The following summarizes my teaching and relevant academic experience.
 - Complex Analysis (**MA2010**)
 - Differential Equations (**MA2020**)
 - Linear Algebra (**MA2031**)
+- Optimization
 - Mathematical Foundations of Data Science (DA5000)
 
 ### Aerospace Engineering Courses
@@ -60,4 +71,4 @@ The following summarizes my teaching and relevant academic experience.
 
 ---
 
-<sub>Last updated: July 2026</sub>
+<sub>Last updated: December 2026</sub>

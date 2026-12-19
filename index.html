@@ -5,14 +5,14 @@ description: "Pradyumnan Raghuveeran - Graduate student in AI research"
 ---
 
 <section class="hero">
-  <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Pradyumnan Raghuveeran">
+  <img class="avatar" src="{{ site.avatar | relative_url }}?v={{ site.time | date: '%s' }}" alt="Pradyumnan Raghuveeran">
   <div>
-    <p class="eyebrow">Graduate student · <a href="https://decode.mit.edu/" target="_blank" rel="noopener">DeCoDe Lab</a>, MIT</p>
+    <p class="eyebrow">SM + PhD student · <a href="https://decode.mit.edu/" target="_blank" rel="noopener">DeCoDe Lab</a>, MIT</p>
     <h1>Pradyumnan Raghuveeran</h1>
     <p class="quote">“If it isn't beautiful, it's probably wrong.” <span>— Paul Dirac</span></p>
     <div class="btns">
       <a class="btn primary" href="{{ '/work_dir/work' | relative_url }}">My work</a>
-      <a class="btn" href="{{ '/assets/pdf/Pradyumnan_CV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
+      <a class="btn" href="{{ '/assets/pdf/Pradyumnan_CV.pdf' | relative_url }}?v={{ site.time | date: '%s' }}" target="_blank" rel="noopener">CV (PDF)</a>
       <a class="btn" href="mailto:{{ site.social-network-links.email }}">Contact</a>
     </div>
   </div>
@@ -27,10 +27,11 @@ description: "Pradyumnan Raghuveeran - Graduate student in AI research"
 <section class="block">
   <h2>Research</h2>
   <div class="cards">
-    <a class="card" href="{{ '/work_dir/work' | relative_url }}"><h3>Open-Play Learning for Agentic Self Assembly</h3></a>
-    <a class="card" href="{{ '/work_dir/gnns' | relative_url }}"><h3>Graph Neural Networks for climate science</h3><p>Rainfall variability over India</p></a>
-    <a class="card" href="{{ '/work_dir/vd' | relative_url }}"><h3>Adaptive Voronoi diagrams of 3D objects</h3><p>Sampling-based algorithms</p></a>
-    <a class="card" href="{{ '/work_dir/fuel_sloshing' | relative_url }}"><h3>Fourier Neural Operators for fuel sloshing</h3><p>Space fuel tanks</p></a>
+    <a class="card" href="{{ '/work_dir/work' | relative_url }}#current-research"><h3>Agentic Engineering Design in AR</h3><p>A voice-driven agent for editable CAD and simulation on Meta Quest 3</p></a>
+    <a class="card" href="{{ '/work_dir/work' | relative_url }}#current-research"><h3>Open-Play Learning of Functional Assemblies</h3><p>How LLM agents behave in task-free MuJoCo environments</p></a>
+    <a class="card" href="{{ '/work_dir/gnns' | relative_url }}"><h3>Graph Neural Networks for Rainfall Stability</h3><p>Predictions at 27,000+ locations across India</p></a>
+    <a class="card" href="{{ '/work_dir/fuel_sloshing' | relative_url }}"><h3>Fourier Neural Operators for Fuel Sloshing</h3><p>Real-time flow fields in space fuel tanks</p></a>
+    <a class="card" href="{{ '/work_dir/vd' | relative_url }}"><h3>Adaptive Voronoi Diagrams of 3D Spheres</h3><p>Published in Computers &amp; Graphics, 2026</p></a>
   </div>
 </section>
 
